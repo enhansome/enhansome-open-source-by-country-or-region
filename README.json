@@ -1115,8 +1115,8 @@
             "id": 1216866481,
             "language": "Nunjucks",
             "license": "MIT",
-            "last_commit": "2026-11-27T06:38:11Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T06:35:26Z",
+            "open_issues": 3,
             "owner": "sharf-shawon",
             "repo": "Awesome-Bangladeshi-Devs",
             "stars": 59,
@@ -1186,7 +1186,7 @@
             "open_issues": 14,
             "owner": "acekyd",
             "repo": "made-in-nigeria",
-            "stars": 1161,
+            "stars": 1160,
             "topics": [
               "africa",
               "made-in-naija",
@@ -1408,7 +1408,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T15:31:16.015Z",
+    "last_updated": "2026-11-28T14:28:35.083Z",
     "original_repository_info": {
       "archived": false,
       "description": "Lists of open source projects mainly made by devs of a country or region. ",
