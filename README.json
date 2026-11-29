@@ -930,7 +930,7 @@
             "open_issues": 72,
             "owner": "mohebifar",
             "repo": "made-in-iran",
-            "stars": 973,
+            "stars": 972,
             "topics": [
               "curated-list",
               "iran",
@@ -1115,8 +1115,8 @@
             "id": 1216866481,
             "language": "Nunjucks",
             "license": "MIT",
-            "last_commit": "2026-11-28T06:35:26Z",
-            "open_issues": 3,
+            "last_commit": "2026-11-29T05:31:11Z",
+            "open_issues": 4,
             "owner": "sharf-shawon",
             "repo": "Awesome-Bangladeshi-Devs",
             "stars": 59,
@@ -1408,7 +1408,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:28:35.083Z",
+    "last_updated": "2026-11-29T14:30:08.068Z",
     "original_repository_info": {
       "archived": false,
       "description": "Lists of open source projects mainly made by devs of a country or region. ",
