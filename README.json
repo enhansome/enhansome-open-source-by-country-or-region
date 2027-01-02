@@ -16,10 +16,10 @@
             "language": null,
             "license": null,
             "last_commit": "2025-11-17T18:22:23Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "chernivtsijs",
             "repo": "made-in-ukraine",
-            "stars": 606,
+            "stars": 607,
             "topics": [
               "awesome",
               "awesome-list",
@@ -76,15 +76,18 @@
             "description": "🇷🇴 A list of cool projects made in Romania.",
             "homepage": null,
             "id": 62721395,
-            "language": null,
+            "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2025-02-13T20:45:11Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-15T17:40:24Z",
+            "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-romania",
             "stars": 145,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "open-source",
+              "romania"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -119,18 +122,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇵🇱 A list of neat projects made in Poland",
+            "description": "🇵🇱 A list of neat projects made in Poland.",
             "homepage": null,
             "id": 64033446,
-            "language": null,
+            "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2025-02-13T20:44:18Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-08T18:26:49Z",
+            "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-poland",
             "stars": 32,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "open-source",
+              "poland"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -147,13 +153,16 @@
             "id": 104641553,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:35:31Z",
+            "last_commit": "2026-12-04T12:27:56Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-bosnia",
             "stars": 27,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "bosnia",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -165,18 +174,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇦🇹 A list of neat projects made in Austria",
+            "description": "🇦🇹 A list of neat projects made in Austria.",
             "homepage": null,
             "id": 64033063,
-            "language": null,
+            "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2025-02-13T20:33:58Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-08T19:35:25Z",
+            "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-austria",
-            "stars": 20,
+            "stars": 19,
             "topics": [
-              "hacktoberfest"
+              "austria",
+              "awesome-list",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -188,18 +200,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇧🇬 A list of neat projects made in Bulgaria",
+            "description": "🇧🇬 A list of neat projects made in Bulgaria.",
             "homepage": null,
             "id": 63953231,
-            "language": null,
+            "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2025-02-13T20:36:30Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-08T05:59:40Z",
+            "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-bulgaria",
             "stars": 15,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "bulgaria",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -211,18 +226,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇫🇷 A list of neat projects made in France",
+            "description": "🇫🇷 A list of neat projects made in France.",
             "homepage": null,
             "id": 65120763,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:39:37Z",
+            "last_commit": "2026-12-04T12:31:45Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-france",
             "stars": 13,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "france",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -234,18 +252,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇵🇹 A list of neat projects made in Portugal",
+            "description": "🇵🇹 A list of neat projects made in Portugal.",
             "homepage": null,
             "id": 65120786,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:44:40Z",
+            "last_commit": "2026-12-04T12:36:37Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-portugal",
             "stars": 12,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "open-source",
+              "portugal"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -257,18 +278,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇬🇷 A list of neat projects made in Greece",
+            "description": "🇬🇷 A list of neat projects made in Greece.",
             "homepage": null,
             "id": 64032614,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:40:00Z",
+            "last_commit": "2026-12-04T12:32:07Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-greece",
             "stars": 11,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "greece",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -280,18 +304,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇧🇾 A list of neat projects made in Belarus",
+            "description": "🇧🇾 A list of neat projects made in Belarus.",
             "homepage": null,
             "id": 64033115,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:34:21Z",
+            "last_commit": "2026-12-04T12:26:51Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-belarus",
             "stars": 10,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "belarus",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -303,18 +330,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇪🇸 A list of neat projects made in Spain",
+            "description": "🇪🇸 A list of neat projects made in Spain.",
             "homepage": null,
             "id": 65120796,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:47:07Z",
+            "last_commit": "2026-12-04T12:39:01Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-spain",
             "stars": 9,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "open-source",
+              "spain"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -326,18 +356,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇩🇰 A list of neat projects made in Denmark",
+            "description": "🇩🇰 A list of neat projects made in Denmark.",
             "homepage": null,
             "id": 65120753,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:38:06Z",
+            "last_commit": "2026-12-04T12:30:17Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-denmark",
             "stars": 8,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "denmark",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -349,18 +382,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇮🇹 A list of neat projects made in Italy",
+            "description": "🇮🇹 A list of neat projects made in Italy.",
             "homepage": null,
             "id": 65120769,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:41:16Z",
+            "last_commit": "2026-12-04T12:33:16Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-italy",
             "stars": 8,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "italy",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -372,18 +408,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇲🇩 A list of neat projects made in Moldova",
+            "description": "🇲🇩 A list of neat projects made in Moldova.",
             "homepage": null,
             "id": 63952220,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:42:48Z",
+            "last_commit": "2026-12-04T12:34:44Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-moldova",
             "stars": 8,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "moldova",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -395,18 +434,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇪🇪 A list of neat projects made in Estonia",
+            "description": "🇪🇪 A list of neat projects made in Estonia.",
             "homepage": null,
             "id": 64033159,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:38:51Z",
+            "last_commit": "2026-12-04T12:31:01Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-estonia",
             "stars": 6,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "estonia",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -418,18 +460,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇳🇱 A list of neat projects made in Netherlands.",
+            "description": "🇳🇱 A list of neat projects made in the Netherlands.",
             "homepage": null,
             "id": 65120775,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-08-06T13:11:27Z",
+            "last_commit": "2026-12-04T12:35:07Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-netherlands",
             "stars": 6,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "netherlands",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -446,13 +491,16 @@
             "id": 63157096,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:45:57Z",
+            "last_commit": "2026-12-04T12:37:52Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-serbia",
             "stars": 6,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "open-source",
+              "serbia"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -464,18 +512,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇭🇷 A list of neat projects made in Croatia",
+            "description": "🇭🇷 A list of neat projects made in Croatia.",
             "homepage": null,
             "id": 64030852,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:37:40Z",
+            "last_commit": "2026-12-04T12:29:52Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-croatia",
             "stars": 5,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "croatia",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -487,18 +538,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇱🇹 A list of neat projects made in Lithuania",
+            "description": "🇱🇹 A list of neat projects made in Lithuania.",
             "homepage": null,
             "id": 64033347,
-            "language": null,
+            "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-20T12:08:05Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-07T17:56:41Z",
+            "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-lithuania",
             "stars": 5,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "lithuania",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -510,18 +564,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇸🇰 A list of neat projects made in Slovakia",
+            "description": "🇸🇰 A list of neat projects made in Slovakia.",
             "homepage": null,
             "id": 64032745,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:46:20Z",
+            "last_commit": "2026-12-04T12:38:13Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-slovakia",
             "stars": 5,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "open-source",
+              "slovakia"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -533,18 +590,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇧🇪 A list of neat projects made in Belgium",
+            "description": "🇧🇪 A list of neat projects made in Belgium.",
             "homepage": null,
             "id": 65120748,
-            "language": null,
+            "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2025-02-13T20:34:45Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-08T18:59:27Z",
+            "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-belgium",
             "stars": 4,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "belgium",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -556,18 +616,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇱🇻 A list of neat projects made in Latvia",
+            "description": "🇱🇻 A list of neat projects made in Latvia.",
             "homepage": null,
             "id": 64033276,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:41:39Z",
+            "last_commit": "2026-12-04T12:33:38Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-latvia",
             "stars": 4,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "latvia",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -579,18 +642,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇸🇮 A list of neat projects made in Slovenia",
+            "description": "🇸🇮 A list of neat projects made in Slovenia.",
             "homepage": null,
             "id": 64032793,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:46:42Z",
+            "last_commit": "2026-12-04T12:38:36Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-slovenia",
             "stars": 4,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "open-source",
+              "slovenia"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -607,13 +673,16 @@
             "id": 105289874,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:42:25Z",
+            "last_commit": "2026-12-04T12:34:22Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-malta",
             "stars": 2,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "malta",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -625,18 +694,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇫🇮 A list of neat projects made in Finland",
+            "description": "🇫🇮 A list of neat projects made in Finland.",
             "homepage": null,
             "id": 65120756,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:39:13Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-04T12:31:23Z",
+            "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-finland",
             "stars": 1,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "finland",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -659,11 +731,11 @@
             "id": 289337987,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-09-08T10:31:32Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-07T13:18:13Z",
+            "open_issues": 6,
             "owner": "felipefialho",
             "repo": "awesome-made-by-brazilians",
-            "stars": 1894,
+            "stars": 1899,
             "topics": [
               "awesome",
               "awesome-brazil",
@@ -685,18 +757,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇨🇱 A list of cool projects made in Chile",
+            "description": "🇨🇱 A list of cool projects made in Chile.",
             "homepage": null,
             "id": 153809313,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:36:53Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-04T12:29:10Z",
+            "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-chile",
             "stars": 20,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "chile",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -708,18 +783,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇨🇴 A list of cool projects made in Colombia",
+            "description": "🇨🇴 A list of cool projects made in Colombia.",
             "homepage": null,
             "id": 153791862,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:37:16Z",
+            "last_commit": "2026-12-04T12:29:32Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-colombia",
             "stars": 18,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "colombia",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -731,18 +809,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇺🇾 A list of cool projects made in Uruguay",
+            "description": "🇺🇾 A list of cool projects made in Uruguay.",
             "homepage": null,
             "id": 153822768,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:49:15Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-04T12:40:09Z",
+            "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-uruguay",
             "stars": 9,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "open-source",
+              "uruguay"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -754,18 +835,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇦🇷 A list of cool projects made in Argentina",
+            "description": "🇦🇷 A list of cool projects made in Argentina.",
             "homepage": null,
             "id": 153805594,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:33:34Z",
+            "last_commit": "2026-12-04T12:26:03Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-argentina",
             "stars": 8,
             "topics": [
-              "hacktoberfest"
+              "argentina",
+              "awesome-list",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -777,18 +861,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇻🇪 A list of cool projects made in Venezuela",
+            "description": "🇻🇪 A list of cool projects made in Venezuela.",
             "homepage": null,
             "id": 153819473,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:49:37Z",
+            "last_commit": "2026-12-04T12:40:30Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-venezuela",
             "stars": 7,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "open-source",
+              "venezuela"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -800,18 +887,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇵🇾 A list of cool projects made in Paraguay",
+            "description": "🇵🇾 A list of cool projects made in Paraguay.",
             "homepage": null,
             "id": 153816156,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:43:34Z",
+            "last_commit": "2026-12-04T12:35:28Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-paraguay",
             "stars": 5,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "open-source",
+              "paraguay"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -823,18 +913,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇵🇪 A list of cool projects made in Peru",
+            "description": "🇵🇪 A list of cool projects made in Peru.",
             "homepage": null,
             "id": 153826856,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:43:56Z",
+            "last_commit": "2026-12-04T12:35:51Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-peru",
-            "stars": 4,
+            "stars": 5,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "open-source",
+              "peru"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -846,18 +939,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇧🇴 A list of cool projects made in Bolivia",
+            "description": "🇧🇴 A list of cool projects made in Bolivia.",
             "homepage": null,
             "id": 153812701,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:35:08Z",
+            "last_commit": "2026-12-04T12:27:35Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-bolivia",
             "stars": 3,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "bolivia",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -869,18 +965,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇪🇨 A list of chevere projects made in Ecuador",
+            "description": "🇪🇨 A list of chévere projects made in Ecuador.",
             "homepage": null,
             "id": 153783383,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:38:29Z",
+            "last_commit": "2026-12-04T12:30:39Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-ecuador",
             "stars": 2,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "ecuador",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -892,18 +991,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇬🇾 A list of cool projects made in Guyana",
+            "description": "🇬🇾 A list of cool projects made in Guyana.",
             "homepage": null,
             "id": 153826190,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-02-13T20:40:22Z",
+            "last_commit": "2026-12-04T12:32:28Z",
             "open_issues": 0,
             "owner": "IonicaBizau",
             "repo": "made-in-guyana",
             "stars": 1,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "guyana",
+              "made-in",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -927,10 +1029,10 @@
             "language": "TypeScript",
             "license": null,
             "last_commit": "2024-03-21T19:51:29Z",
-            "open_issues": 77,
+            "open_issues": 78,
             "owner": "mohebifar",
             "repo": "made-in-iran",
-            "stars": 974,
+            "stars": 975,
             "topics": [
               "curated-list",
               "iran",
@@ -982,7 +1084,7 @@
             "open_issues": 0,
             "owner": "mvximenko",
             "repo": "rpg-card",
-            "stars": 276,
+            "stars": 277,
             "topics": [
               "baldurs-gate",
               "baldurs-gate-3",
@@ -1067,8 +1169,8 @@
             "id": 289402069,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-03-16T09:35:30Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-18T16:40:03Z",
+            "open_issues": 4,
             "owner": "jeswinsimon",
             "repo": "awesome-made-by-indians",
             "stars": 135,
@@ -1087,18 +1189,21 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🇹🇷 A list of neat projects made in Turkey",
+            "description": "🇹🇷 A list of neat projects made in Turkey.",
             "homepage": null,
             "id": 64032893,
-            "language": null,
+            "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2025-08-06T13:16:22Z",
+            "last_commit": "2026-12-15T17:36:30Z",
             "open_issues": 2,
             "owner": "IonicaBizau",
             "repo": "made-in-turkey",
-            "stars": 86,
+            "stars": 87,
             "topics": [
-              "hacktoberfest"
+              "awesome-list",
+              "made-in",
+              "open-source",
+              "turkey"
             ]
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -1115,11 +1220,11 @@
             "id": 1216866481,
             "language": "Nunjucks",
             "license": "MIT",
-            "last_commit": "2026-12-02T20:33:12Z",
-            "open_issues": 7,
+            "last_commit": "2027-01-02T04:48:11Z",
+            "open_issues": 15,
             "owner": "sharf-shawon",
             "repo": "Awesome-Bangladeshi-Devs",
-            "stars": 59,
+            "stars": 60,
             "topics": [
               "automation",
               "awesome",
@@ -1156,10 +1261,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-09-17T19:29:50Z",
-            "open_issues": 3,
+            "open_issues": 5,
             "owner": "webstyle",
             "repo": "made-in-uzbekistan",
-            "stars": 25,
+            "stars": 24,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:55.273Z"
@@ -1182,11 +1287,11 @@
             "id": 85386965,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-12-01T02:01:34Z",
-            "open_issues": 15,
+            "last_commit": "2026-12-28T09:19:31Z",
+            "open_issues": 18,
             "owner": "acekyd",
             "repo": "made-in-nigeria",
-            "stars": 1163,
+            "stars": 1166,
             "topics": [
               "africa",
               "made-in-naija",
@@ -1233,7 +1338,7 @@
             "open_issues": 1,
             "owner": "codedivoire",
             "repo": "made-in-ci",
-            "stars": 62,
+            "stars": 63,
             "topics": [
               "coast",
               "code",
@@ -1261,7 +1366,7 @@
             "open_issues": 1,
             "owner": "devcongress",
             "repo": "made-in-ghana",
-            "stars": 54,
+            "stars": 55,
             "topics": [
               "devcongress",
               "development",
@@ -1408,7 +1513,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T05:30:56.903Z",
+    "last_updated": "2027-01-02T12:37:35.742Z",
     "original_repository_info": {
       "archived": false,
       "description": "Lists of open source projects mainly made by devs of a country or region. ",
